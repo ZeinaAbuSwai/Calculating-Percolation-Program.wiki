@@ -6,7 +6,7 @@ We use a hybrid of waterfall and Scrum processes.
 ### Initial Feature List
 
 1. The user will enter 2 parameters; the conductivity parameter and the probability parameter of each edge existing.
-2. The user will get back a table with all the possible values of conductivity that our program have calculated, and the possibility of getting each value.  
+2. The user will get back a table with all the possible values of conductivity that our program has calculated and the probability of getting each value.  
 
 ### Initial Planning
 1. Meet with our mentor, understand the project's requirements, and write down an initial proposal report.
