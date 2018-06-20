@@ -1,7 +1,7 @@
 ## Table of Contents
 
-*  ####   [Iteration Goals](https://github.com/ZeinaAbuSwai/Calculating-Percolation-Program/wiki/Iteration-1--DESIGN#iteration-goals)
-*  ####  [Tests](https://github.com/ZeinaAbuSwai/Calculating-Percolation-Program/wiki/Iteration-1--DESIGN#tests)
+*  ####   [Iteration Goals](https://github.com/ZeinaAbuSwai/Calculating-Percolation-Program/wiki/Iteration-2---3x3-grid#iteration-goals)
+*  ####  [Tests](https://github.com/ZeinaAbuSwai/Calculating-Percolation-Program/wiki/Iteration-2---3x3-grid#tests)
 
 
 ## Iteration Goals
@@ -12,4 +12,4 @@ solve the problem for : 3x3
 
 
 * #### Next iteration  
-[Iteration-2 FUNCTIONALITY](https://github.com/ZeinaAbuSwai/Salametcom/wiki/Iteration-2---FUNCTIONALITY)
+[Iteration 3 - 4x4 grid](https://github.com/ZeinaAbuSwai/Calculating-Percolation-Program/wiki/Iteration-3---4x4-grid)
