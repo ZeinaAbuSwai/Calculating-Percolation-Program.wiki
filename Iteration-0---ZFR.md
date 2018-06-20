@@ -23,19 +23,11 @@ c. Preliminary documentation
 
  
 ## Documentation
-[User Manual](https://github.com/ZeinaAbuSwai/Salametcom/wiki/User-Manual)
+[User Manual](https://github.com/ZeinaAbuSwai/Calculating-Percolation-Program/wiki/User-Manual)
 
 ## Meeting Summaries
 [Calendar](https://calendar.google.com/calendar/embed?src=27bpfsem1mrdg1l29dfge3l0e4%40group.calendar.google.com&ctz=Asia%2FJerusalemhttps://calendar.google.com/calendar/embed?src=27bpfsem1mrdg1l29dfge3l0e4%40group.calendar.google.com&ctz=Asia%2FJerusalem)
 
-## Retrospective
-### Sequence Diagram
-![Sequence Diagram](https://github.com/ZeinaAbuSwai/Salametcom/blob/master/SiquenceDiagram.png)
-### CRC diagram
-![Class Diagram](https://github.com/ZeinaAbuSwai/Salametcom/blob/master/ClassDiagram.png)
-### Deployment Diagrams
-The Uml modeling describe the Physical components that are designed for our application and the type of interfaces between them.
-![Deployment Diagram](https://github.com/ZeinaAbuSwai/Salametcom/blob/master/salametcom%20deployment%20diagram%20MVC5.jpg)
 
 ### Process, Methods & Tools
 - Java
@@ -43,4 +35,4 @@ The Uml modeling describe the Physical components that are designed for our appl
 - Apache commons
 - SWT
 
-## Next [Iteration-1 DESIGN](https://github.com/ZeinaAbuSwai/Salametcom/wiki/Iteration-1--DESIGN)
+## Next [Iteration-1 DESIGN](https://github.com/ZeinaAbuSwai/Calculating-Percolation-Program/wiki/Iteration-1--DESIGN)
