@@ -2,8 +2,6 @@
 
 *  ####   [Iteration Goals](https://github.com/ZeinaAbuSwai/Calculating-Percolation-Program/wiki/Iteration-1--DESIGN#iteration-goals)
 *  ####  [Tests](https://github.com/ZeinaAbuSwai/Calculating-Percolation-Program/wiki/Iteration-1--DESIGN#tests)
-* #### [Results](https://github.com/ZeinaAbuSwai/Calculating-Percolation-Program/wiki/Iteration-1--DESIGN#results)
-* #### [Retrospective](https://github.com/ZeinaAbuSwai/Calculating-Percolation-Program/wiki/Iteration-1--DESIGN#retrospective)
 ***
 
 ## Iteration Goals
