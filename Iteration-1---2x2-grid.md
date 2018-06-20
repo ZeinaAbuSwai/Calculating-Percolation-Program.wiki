@@ -26,4 +26,4 @@ we got the calculations we expected.
 
 
 * #### Next iteration  
-[Iteration-2 FUNCTIONALITY](https://github.com/ZeinaAbuSwai/Salametcom/wiki/Iteration-2---FUNCTIONALITY)
+[Iteration 2 - 3x3 grid](https://github.com/ZeinaAbuSwai/Calculating-Percolation-Program/wiki/Iteration-2---3x3-grid)
