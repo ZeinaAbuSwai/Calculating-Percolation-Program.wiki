@@ -1,6 +1,6 @@
 ## Table of Contents
 
-*  ####   [Iteration Goals]https://github.com/ZeinaAbuSwai/Calculating-Percolation-Program/wiki/Iteration-3---4x4-grid#iteration-goals)
+*  ####   [Iteration Goals](https://github.com/ZeinaAbuSwai/Calculating-Percolation-Program/wiki/Iteration-3---4x4-grid#iteration-goals)
 * #### [Retrospective](https://github.com/ZeinaAbuSwai/Calculating-Percolation-Program/wiki/Iteration-3---4x4-grid#retrospective)
 ***
 
