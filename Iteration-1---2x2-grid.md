@@ -1,9 +1,9 @@
 ## Table of Contents
 
-*  ####   [Iteration Goals](https://github.com/ZeinaAbuSwai/Calculating-Percolation-Program/wiki/Iteration-1--DESIGN#iteration-goals)
-*  ####  [Tests](https://github.com/ZeinaAbuSwai/Calculating-Percolation-Program/wiki/Iteration-1--DESIGN#tests)
-* #### [Results](https://github.com/ZeinaAbuSwai/Calculating-Percolation-Program/wiki/Iteration-1--DESIGN#results)
-* #### [Retrospective](https://github.com/ZeinaAbuSwai/Calculating-Percolation-Program/wiki/Iteration-1--DESIGN#retrospective)
+*  ####   [Iteration Goals](https://github.com/ZeinaAbuSwai/Calculating-Percolation-Program/wiki/Iteration-1---2x2-grid#iteration-goals)
+*  ####  [Tests](https://github.com/ZeinaAbuSwai/Calculating-Percolation-Program/wiki/Iteration-1---2x2-grid#tests)
+* #### [Results](https://github.com/ZeinaAbuSwai/Calculating-Percolation-Program/wiki/Iteration-1---2x2-grid#results)
+* #### [Retrospective](https://github.com/ZeinaAbuSwai/Calculating-Percolation-Program/wiki/Iteration-1---2x2-grid#retrospective)
 ***
 
 ## Iteration Goals
