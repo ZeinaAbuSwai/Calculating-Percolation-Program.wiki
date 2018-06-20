@@ -35,4 +35,4 @@ c. Preliminary documentation
 - Apache commons
 - SWT
 
-## Next [Iteration-1 DESIGN](https://github.com/ZeinaAbuSwai/Calculating-Percolation-Program/wiki/Iteration-1--DESIGN)
+## Next [Iteration-1 DESIGN](https://github.com/ZeinaAbuSwai/Calculating-Percolation-Program/wiki/Iteration-1---2x2-grid)
